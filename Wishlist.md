@@ -13,8 +13,8 @@ and optionally support the min/max using the comments. We could then generate a 
 valid js variable name regex:  
 http://stackoverflow.com/questions/1661197/valid-characters-for-javascript-variable-names
 
-gui generation:
-http://code.google.com/p/dat-gui/
+gui generation:  
+http://code.google.com/p/dat-gui/  
 http://workshop.chromeexperiments.com/examples/gui/#1--Basic-Usage
 
 
