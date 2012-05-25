@@ -1,3 +1,8 @@
+### Fine-tuned sliders
+The ability to hold down a key, like shift or alt, while using a slider to make it be much more precise. Right now it is hard to use the slider to fine-tune things sometimes.
+
+-- Old 
+
 ### Draggable resize the text editor
 Have something like an anchor in the top left corner of the text editor and make it draggable to resize the editor
 
