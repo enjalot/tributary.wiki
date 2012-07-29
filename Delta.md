@@ -21,9 +21,9 @@ tributary.run = function(g, t) {
 }
 ```
 The important things to note are the **g** and **t** variables.  
-**g** is where you want to append things to (**don't do d3.select("svg")**, it will ruin the effect!). Delta sets up a group element for you to do all of your visualizing inside of, this is actually good practice in general when writing d3 code so might as well get used to it ;)
+**g** is where you want to append things to (**don't** do d3.select("svg"), Delta's assumptions won't work!). Delta sets up a group element for you to do all of your visualizing inside of, this is actually good practice in general when writing d3 code so might as well get used to it ;)
 
-**t** is your time variable, it will be a number between 0 and 1, this is what happens internally in [d3 transitions](https://github.com/mbostock/d3/wiki/Transitions). **t** is set by the slider, so when you click Play and the slider moves, the run function will be called with the current value of the slider. The exception to this is if you set an [easing function](https://github.com/mbostock/d3/wiki/Transitions#wiki-d3_ease) (demonstrated below), the slider will move from 0 to 1 linearly, but the value of **t** will be affected by the easing function.
+**t** is your time variable, it will be a number between 0 and 1, this is what happens internally in [d3 transitions](https://github.com/mbostock/d3/wiki/Transitions). **t** is set by the slider, so when you click Play and the slider moves, the run function will be called with the current value of the slider. The exception to this is if you set an [easing function](https://github.com/mbostock/d3/wiki/Transitions#wiki-d3_ease) (see [Useful built-ins](Delta#wiki-builtins)), the slider will move from 0 to 1 linearly, but the value of **t** will be affected by the easing function.
 
 ###BV "clones"
 When you click the BV button, you will notice that you can see the past, present and future of your transition. This is done by creating a group element for 10 slices in time and calling the run function wich each distinct group at its time value. The number of clones and their opacity can be set with some built-ins described in the Useful built-ins section below.  
@@ -41,7 +41,7 @@ tributary.run = function(g, t, i) {
 ```
 An example which utilizes this can be found here: http://enjalot.com/delta/2958295/  
 
-###Useful built-ins
+<a name="builtins" href="Delta#wiki-builtins">###Useful built-ins</a>
 You always have access to the tributary object within the scope of your code, this object has some useful functions and attributes:  
 ```js
 tributary.loop = "period"; //sets the looping mode. other values are "off" and "pingpong"
