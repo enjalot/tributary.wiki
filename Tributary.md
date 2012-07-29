@@ -33,7 +33,7 @@ trib_options.x = { min: 0, max: 10 }; //sets the options for the datGUI slider
 
 ##Available Libraries  
 [d3.js](http://d3js.org/)  
-[d3 plugins](https://github.com/d3/d3-plugins)
+[d3 plugins](https://github.com/d3/d3-plugins)  
 [jquery](http://jquery.com/)  
 [underscore](http://underscorejs.org/)  
 [backbone](http://backbonejs.org/)  
