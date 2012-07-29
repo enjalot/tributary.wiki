@@ -67,5 +67,8 @@ trib_options.x = { min: 0, max: 10 }; //sets the options for the datGUI slider
 A gallery: http://newhive.com/enjalot/delta  
 basics: http://enjalot.com/delta/2958511/  
 pie arcs: http://enjalot.com/delta/2958485/  
+rotating about: http://enjalot.com/delta/3202512/  
 dancing dots: http://enjalot.com/delta/2958513/  
 text on path: http://enjalot.com/delta/2958295/  
+spinning squares: http://enjalot.com/delta/3107064/  
+moving pattern: http://enjalot.com/delta/3191074/  
