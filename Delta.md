@@ -41,15 +41,15 @@ tributary.run = function(g, t, i) {
 ```
 An example which utilizes this can be found here: http://enjalot.com/delta/2958295/  
 
-<a name="builtins" href="Delta#wiki-builtins">###Useful built-ins</a>
+###<a name="builtins" href="Delta#wiki-builtins">Useful built-ins</a>
 You always have access to the tributary object within the scope of your code, this object has some useful functions and attributes:  
 ```js
 tributary.loop = "period"; //sets the looping mode. other values are "off" and "pingpong"
 tributary.duration = 3000; //time in milliseconds for the slider to go from one end to the other
 
 tributary.ease = d3.ease("linear"); //see list of d3 easing functions linked above
-tributary.n_clones = 10;
-tributary.clone_opacity = 0.4;
+tributary.n_clones = 10; //number of clones to use for BV button
+tributary.clone_opacity = 0.4; //opacity of each clone
 
 
 //same as basic tributary:
