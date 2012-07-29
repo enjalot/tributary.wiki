@@ -11,7 +11,22 @@ Tributary allows you to write javascript code in the browser, and see the result
 In Tributary saving and sharing are pretty much the same thing, just click the fork button and you're URL will update to a unique address for your live code. Behind the scenes tributary saves the code in your editor to a github gist (if you aren't logged in, it will be an anonymous gist). 
 
 ##Assumptions  
-Tributary makes some assumptions about what you want to do with your code. The main assumption in tributary is that you want to generate visuals with SVG. Tributary 
+Tributary makes some assumptions about what you want to do with your code. The main assumption in tributary is that you want to generate visuals with SVG. Tributary provides you with an existing svg element, which can be accessed like so:
+```js
+var svg = d3.select("svg");
+```
+Every time the code is re-evaluated (by editing it, or resizing the window) the svg element is emptied prior to the code being run. The svg element only gets emptied if the code does not encounter an error
+
+###Useful built-in functions
+```js
+tributary.sw //current width of the svg element (always fills the window)
+tributary.sh //current height of the svg element (always fills the window)
+tributary.trace = true; //turns on the logging of error messages (off by default because every key-stroke can set off an error)
+
+//datGUI (only supports numbers for now)
+trib.x = 5; //adds x to the datGUI window
+trib_options.x = { min: 0, max: 10 }; //sets the options for the datGUI slider
+```
 
 ##Available Libraries  
 d3.js  
