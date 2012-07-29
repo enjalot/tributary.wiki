@@ -9,13 +9,13 @@ Try clicking the "Play" button, and then try the "BV" button. Then play with som
 
 ##Assumptions  
 The main assumption in Delta is that you want to explore transitions. If you try to do a transition in Tributary and then play  with the variables in your code, you will notice that you can't see whats going on because the transition resets every time the code changes. To avoid this, Delta provides you a way to structure your code so that the state of your transition is maintained. This just means that if the time slider at the top is half-way across, you will see the transition half-way completed as you change variables.  
-The structure is as follows:
+The structure is as follows (you must follow this structure for Delta to work):
 ```js
 tributary.init = function(g) {
   //initialize things here
   g.append(...)
 }
-tributary.run = function(g,t) {
+tributary.run = function(g, t) {
   //do time related code here
   g.selectAll(...)
 }
@@ -25,13 +25,29 @@ The important things to note are the **g** and **t** variables.
 
 **t** is your time variable, it will be a number between 0 and 1, this is what happens internally in [d3 transitions](https://github.com/mbostock/d3/wiki/Transitions). **t** is set by the slider, so when you click Play and the slider moves, the run function will be called with the current value of the slider. The exception to this is if you set an [easing function](https://github.com/mbostock/d3/wiki/Transitions#wiki-d3_ease) (demonstrated below), the slider will move from 0 to 1 linearly, but the value of **t** will be affected by the easing function.
 
+###BV "clones"
+When you click the BV button, you will notice that you can see the past, present and future of your transition. This is done by creating a group element for 10 slices in time and calling the run function wich each distinct group at its time value. The number of clones and their opacity can be set with some built-ins described in the Useful built-ins section below.  
+You can have an optional **i** variable in the Delta structure: 
+```js
+tributary.init = function(g, i) {
+  //initialize things here
+  g.append(...)
+  .style("fill", d3.scale.category20()(i)); //color by clone
+}
+tributary.run = function(g, t, i) {
+  //do time related code here
+  g.selectAll(...)
+}
+```
+An example which utilizes this can be found here: http://enjalot.com/delta/2958295/  
+
 ###Useful built-ins
 You always have access to the tributary object within the scope of your code, this object has some useful functions and attributes:  
 ```js
 tributary.loop = "period"; //sets the looping mode. other values are "off" and "pingpong"
 tributary.duration = 3000; //time in milliseconds for the slider to go from one end to the other
 
-tributary.ease = d3.ease("linear"); //see list of d3 [easing functions](https://github.com/mbostock/d3/wiki/Transitions#wiki-d3_ease)
+tributary.ease = d3.ease("linear"); //see list of d3 easing functions linked above
 tributary.n_clones = 10;
 tributary.clone_opacity = 0.4;
 
@@ -46,14 +62,10 @@ trib.x = 5; //adds x to the datGUI window
 trib_options.x = { min: 0, max: 10 }; //sets the options for the datGUI slider
 ```
 
-##Available Libraries  
-d3.js  
-jquery  
-underscore  
-backbone  
-coffeescript  
 
 ##List of Examples
-basics: http://enjalot.com/tributary/2958196/  
-rgb: http://enjalot.com/tributary/2958199/  
-sinwaves: http://enjalot.com/tributary/2958568/  
+A gallery: http://newhive.com/enjalot/delta
+basics: http://enjalot.com/delta/2958511/  
+pie arcs: http://enjalot.com/delta/2958485/  
+dancing dots: http://enjalot.com/delta/2958513/  
+text on path: http://enjalot.com/delta/2958295/  
