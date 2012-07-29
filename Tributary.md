@@ -32,11 +32,18 @@ trib_options.x = { min: 0, max: 10 }; //sets the options for the datGUI slider
 ```
 
 ##Available Libraries  
-d3.js  
-jquery  
-underscore  
-backbone  
-coffeescript  
+[d3.js](http://d3js.org/)  
+[d3 plugins](https://github.com/d3/d3-plugins)
+[jquery](http://jquery.com/)  
+[underscore](http://underscorejs.org/)  
+[backbone](http://backbonejs.org/)  
+[coffeescript](http://coffeescript.org/)
+
+###Libraries used
+[Inlet](https://github.com/enjalot/Inlet)  
+[CodeMirror](http://codemirror.net/)  
+[ColorPicker](http://mudcu.be/journal/2012/04/color-picker/)  
+[datGUI](http://code.google.com/p/dat-gui/)  
 
 ##List of Examples
 basics: http://enjalot.com/tributary/2958196/  
