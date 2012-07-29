@@ -43,6 +43,6 @@ basics: http://enjalot.com/tributary/2958196/
 rgb: http://enjalot.com/tributary/2958199/  
 sinwaves: http://enjalot.com/tributary/2958568/  
 color spaces: http://enjalot.com/tributary/3108149/  
-tubes: http://enjalot.com/tributary/2958148/
-icons: http://enjalot.com/tributary/2958637/
-toggle button: http://enjalot.com/tributary/3202575/
+tubes: http://enjalot.com/tributary/2958148/  
+icons: http://enjalot.com/tributary/2958637/  
+toggle button: http://enjalot.com/tributary/3202575/  
