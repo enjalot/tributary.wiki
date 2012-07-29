@@ -17,7 +17,8 @@ var svg = d3.select("svg");
 ```
 Every time the code is re-evaluated (by editing it, or resizing the window) the svg element is emptied prior to the code being run. The svg element only gets emptied if the code does not encounter an error
 
-###Useful built-in functions
+###Useful built-ins
+You always have access to the tributary object within the scope of your code, this object has some useful functions and attributes:  
 ```js
 tributary.sw //current width of the svg element (always fills the window)
 tributary.sh //current height of the svg element (always fills the window)
@@ -36,9 +37,6 @@ backbone
 coffeescript  
 
 ##List of Examples
-basics:
-http://enjalot.com/tributary/2958196/
-rgb:
-http://enjalot.com/tributary/2958199/
-sinwaves:
-http://enjalot.com/tributary/2958568/
+basics: http://enjalot.com/tributary/2958196/  
+rgb: http://enjalot.com/tributary/2958199/  
+sinwaves: http://enjalot.com/tributary/2958568/  
