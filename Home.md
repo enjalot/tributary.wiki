@@ -11,10 +11,12 @@ The Tributary project consists on several "views" which make different assumptio
 Delta (for exploring time)  
 
 Cypress (for exploring Canvas with a run loop)  
-HourGlass (run loop with SVG)  
+HourGlass (for exploring run loops with SVG)  
 
 Flow (for exploring music visualization with SVG)  
 Flood (for exploring music visualizaiton with Canvas)  
 
 BigFish (for exploring simulations with SVG)  
 Fly (for exploring simulations with Canvas)  
+
+RepTile (for exploring tiled patterns)
