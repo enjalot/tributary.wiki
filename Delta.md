@@ -4,7 +4,8 @@ Delta is the starting point for exploring time and transitions in your visualiza
 You can create a new Delta tributary at:  
 [http://enjalot.com/delta](http://enjalot.com/delta)
 
-###Basic Example: http://enjalot.com/delta/2958511/  
+###Basic Example:  
+http://enjalot.com/delta/2958511/  
 Try clicking the "Play" button, and then try the "BV" button. Then play with some of the variables at the top of the code to see the possibilities!
 
 ##Assumptions  
