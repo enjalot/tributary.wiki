@@ -6,6 +6,7 @@ find you want to make your own view.
 Make sure you have a recent Python, 2.6+ should work.  
 Install flask:  
 ```sudo easy_install flask``` or ```sudo pip install flask```
+
 ```
 git clone https://github.com/enjalot/tributary
 cd ./tributary
