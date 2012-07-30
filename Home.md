@@ -22,3 +22,4 @@ Fly (for exploring simulations with Canvas)
 RepTile (for exploring tiled patterns)
 
 #[Development](https://github.com/enjalot/tributary/wiki/Development)
+Want to add your own views? Fork me and [get started!](https://github.com/enjalot/tributary/wiki/Development)
