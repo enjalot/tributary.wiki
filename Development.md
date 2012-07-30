@@ -48,7 +48,7 @@ found in: static/data
 
 
 #Apache
-If you want to deploy behind apache, check out the sample apache config in server/sample_apache_config.txt
+If you want to deploy behind apache, check out the sample apache config in server/sample_apache_config.txt  
 Make sure you have mod_wsgi enabled!
 
 
