@@ -1,6 +1,6 @@
 # Google Hangout / Tributary Refactor
-## Agenda
 
+## 11/10 Agenda
 ### UI
 + Improve UI code to make it easier to change/contribute
 + Move over to some templating engine? (Mustache? Something else?)
