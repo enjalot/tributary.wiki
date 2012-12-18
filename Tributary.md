@@ -30,6 +30,11 @@ tributary.trace = true; //turns on the logging of error messages (off by default
 trib.x = 5; //adds x to the datGUI window
 trib_options.x = { min: 0, max: 10 }; //sets the options for the datGUI slider
 ```
+Tributary also has built-in convenience methods for accessing json, csv, and tsv. Create a new tab and name it according to the filetype you want to access, for example; `your_file.json`, then fill the tab with your data. In your main `inlet.js` access the file using:
+```js
+var data = tributary.your_file;  // note: no extention needed for reading
+console.log(data) // to inspect
+```
 
 ##Available Libraries  
 [d3.js](http://d3js.org/)  
