@@ -1,4 +1,5 @@
 * Latest gists section
+* Better URLs (less numbers/characeters or use gist-title when possible)
 * "Most popular on Tributary today" section
 * Ability for a Tributary to have it's own analytics, see what users viewed your Tributary, if anyone made any modifications/changes/forks
 * Tree/diagram to visualize modifications/forks of inlets 
