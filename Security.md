@@ -1,0 +1,6 @@
+Tributary evaluates user code loaded from the internet, which is like leaving your doors unlocked and posting an ad about it on craigslist. In order to secure your login from the cretins on the net we use an iframe to separate evaluated code from your session.  
+
+Essentially all of the tributary interface is "insecure" in that a user could write any javascript they want and have it executed when you load their inlet. The thing you have that you don't want their code to access is the session you have when you logged in through github. What we do is have the login and session code in the main tributary.io domain, this code will post your gist to the server when you save an inlet (and the server checks your session before it sends it off to github). In order to keep arbitrary user code away from that session we load the tributary ui (which is what evaluates code) into an iframe on a subdomain. This iframe cannot access the session information of the parent (because of strict browser rules about cross domain scripting). 
+
+The way we can save or get login information is through the use of postMessage. This allows the two frames to communicate with each other in a secure and very limited way. 
+https://developer.mozilla.org/en-US/docs/DOM/window.postMessage
