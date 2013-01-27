@@ -51,5 +51,23 @@ found in: static/data
 If you want to deploy behind apache, check out the sample apache config in server/sample_apache_config.txt  
 Make sure you have mod_wsgi enabled!
 
+#node_modules and server.js
+server.js is still under active development as a replacement for the python/flask based server.  These node.js modules are needed to `make` and run `node server.js` 
+* uglify-js@1
+* handlebars
+* less
+* express
+* connect-mongo
+* mongoskin
 
-
+server.js also requires settings.js with the following defined:
+```
+var config = {
+    port: 8080,
+    SECRET: "SECRET",
+    GITHUB_CLIENT_ID: "id",
+    GITHUB_CLIENT_SECRET: "gitsecret",
+    IMGUR_CLIENT_ID: "id",
+};
+module.exports = config;
+```
