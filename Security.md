@@ -6,6 +6,10 @@ Essentially all of the tributary interface is "insecure" in that a user could wr
 The way we can save is through the use of postMessage. This allows the two frames to communicate with each other in a secure and very limited way.   
 https://developer.mozilla.org/en-US/docs/DOM/window.postMessage  
 
-Communication will be limited to the parent asking the iframe for the json data to be sent up. the iframe will have no ability to initiate a save or fork, and will not be aware of login information or even the gistid.
+Communication will be limited to the parent asking the iframe for the json data to be sent up. the iframe will have no ability to initiate a save or fork, and will not be aware of login information or even the gistid.  
+
+The code for the header is in /static/header.js. You can see the postMessage related code at the top of the file, which calls certain functions depending on user input from the header or the iframe. The trickiest part of the code is probably the "salt" which is a random number which the iframe must pass back to the header in order to make a save request (which includes forking). This is to ensure that user scripts can't invoke save commands from within the iframe.
+
+![header and image diagram](http://i.imgur.com/55ciqR2.png)
 
 
