@@ -12,7 +12,7 @@ npm install
 cp example-settings.js settings.js
 node server.js
 ```
-Open your browser to http://localhost:8888/ or http://localhost:8888/tributary
+Open your browser to [http://localhost:8888/](http://localhost:8888/) or [http://localhost:8888/inlet](http://localhost:8888/inlet)
 
 #Github Auth
 If you want to have github authentication working you will need to setup a github app:
