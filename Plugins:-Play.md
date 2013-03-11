@@ -22,7 +22,7 @@ tributary.run = function(g, t) {
 }
 ```
 The important things to note are the **g** and **t** variables.  
-**g** is where you want to append things to (**don't** do d3.select("svg"), Delta's assumptions won't work!). Delta sets up a group element for you to do all of your visualizing inside of, this is actually good practice in general when writing d3 code so might as well get used to it ;)
+**g** is where you want to append things to. **Do not** use d3.select("svg"), the plugin's assumptions won't work!. Delta sets up a group element for you to do all of your visualizing inside of, this is actually good practice in general when writing d3 code so might as well get used to it ;)
 
 **t** is your time variable, it will be a number between 0 and 1, this is what happens internally in [d3 transitions](https://github.com/mbostock/d3/wiki/Transitions). **t** is set by the slider, so when you click Play and the slider moves, the run function will be called with the current value of the slider. The exception to this is if you set an [easing function](https://github.com/mbostock/d3/wiki/Transitions#wiki-d3_ease) (see [Useful built-ins](Delta#wiki-builtins)), the slider will move from 0 to 1 linearly, but the value of **t** will be affected by the easing function.
 
