@@ -4,7 +4,7 @@ Welcome to the tributary wiki!
 
 Tributary is an experimental environment for rapidly prototyping visualization code. The environment provides several libraries useful for this kind of coding, as well as a simple interface for live code editing. 
 
-#Plugins
+##Plugins
 The are several [Plugins](https://github.com/enjalot/tributary/wiki/Plugins) which make different assumptions about the code you write in tributary.
 
 ##Getting Started
