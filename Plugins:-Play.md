@@ -4,6 +4,10 @@ The Play plugin enables you to play with time.
 When this plugin is instantiated, it adds __Play__, __Loop__ and __Restart__ buttons to the Config panel.  
 When a user enables them they will see some buttons and a slider control appear in the display area.
 
+##Examples
+* Simple SVG animation: http://tributary.io/inlet/5131097
+* Canvas based animation: http://tributary.io/inlet/5105423
+
 ##Assumptions  
 The main assumption is that you want to explore transitions. If you try to do a transition in Tributary and then play  with the variables in your code, you will notice that you can't see whats going on because the transition resets every time the code changes. To avoid this, the Play plugin provides you a way to structure your code so that the state of your transition is maintained. This just means that if the time slider at the top is half-way across, you will see the transition half-way completed as you change variables.  
 The structure is as follows
