@@ -4,7 +4,7 @@ Tributary's core functionality is being rewritten as plugins to make it easier t
 A current restriction is that plugins need to be served from a CORS enabled host.
 
 ## Using a plugin
-You can load a plugin by giving tributary a url to your *plugin.json* file:
+You can load a plugin by giving tributary a url to your _plugin.json_ file:
 ```
 var tb = Tributary();
 tb.loadPlugin("/static/plugins/play/plugin.json",
