@@ -5,7 +5,7 @@ A current restriction is that plugins need to be served from a CORS enabled host
 
 # Using a plugin
 You can load a plugin by giving tributary a url to your __plugin.json__ file:
-```
+```js
 var tb = Tributary();  
 tb.loadPlugin(
   "/static/plugins/play/plugin.json",  
@@ -29,7 +29,7 @@ Plugins are currently expected to provide the following files:
 
 The __index.html__ and __style.css__ may be empty.  
 __index.js__ must be of the form:
-```
+```js
 Tributary.plugin("myPluginId", myPluginFunction);
 
 function myPluginFunction(tributary, plugin) {
@@ -42,7 +42,7 @@ function myPluginFunction(tributary, plugin) {
 ```
 
 Your __plugin.json__ is a manifest like:
-```
+```js
 {
   "id": "play"
 , "description": "time controls, play with time!"
