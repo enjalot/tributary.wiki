@@ -40,3 +40,6 @@ tributary.run = function(g, t, i) {
   g.selectAll(...)
 }
 ```
+
+##Code
+[Browse the code](https://github.com/enjalot/tributary/tree/master/static/plugins/play)
