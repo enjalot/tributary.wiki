@@ -9,10 +9,10 @@ The are several [Plugins](https://github.com/enjalot/tributary/wiki/Plugins) whi
 
 ##Getting Started
 You can create a new tributary at:  
-[http://enjalot.com/tributary](http://enjalot.com/tributary)
+[http://tributary.io/inlet](http://enjalot.com/inlet)
 
 ##What does it do?
-Tributary allows you to write javascript code in the browser, and see the results immediately! Whenever you type anything into the code editor, Tributary will re-evaluate the code. 
+Tributary helps you to write code in the browser, and see the results immediately! Whenever you type anything into the code editor, Tributary will re-evaluate the code. 
 
 You can do more than just write code with Tributary, you can also play with it! Try clicking on any number in the code editor, and you will get a slider that pops up. This slider lets you quickly change that number and see what happens immediately. Are you using hex codes like "#ff0000" in your code? If so, just click on one and use the color picker that pops up!
 
