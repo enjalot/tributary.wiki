@@ -6,10 +6,13 @@ A current restriction is that plugins need to be served from a CORS enabled host
 # Using a plugin
 You can load a plugin by giving tributary a url to your __plugin.json__ file:
 ```
-var tb = Tributary();
-tb.loadPlugin("/static/plugins/play/plugin.json",
-options,  //Object: options to pass to the plugin if any
-function(err) { //error callback });
+var tb = Tributary();  
+tb.loadPlugin(
+  "/static/plugins/play/plugin.json",  
+  options,  //Object: options to pass to the plugin if any  
+  function(err) { 
+    //error callback 
+  });  
 ```
 
 # Official plugins
