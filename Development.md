@@ -22,5 +22,6 @@ Application Name: foo
 Main URL, Callback URL = http://localhost:8888/github-authenticated
 ```
 
-##Plugins
-You can extend tributary just by typing code into itself! If you want to add functionality as a plugin, Tributary provides a [Plugin System](https://github.com/enjalot/tributary/wiki/Plugins)
+#[Plugins](https://github.com/enjalot/tributary/wiki/Plugins)
+You can extend tributary just by typing code into itself! If you want to add functionality as a plugin,  
+Tributary provides a [Plugin System](https://github.com/enjalot/tributary/wiki/Plugins)
