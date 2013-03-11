@@ -7,7 +7,9 @@ A current restriction is that plugins need to be served from a CORS enabled host
 You can load a plugin by giving tributary a url to your *plugin.json* file:
 ```
 var tb = Tributary();
-tb.loadPlugin("/static/plugins/play/plugin.json");
+tb.loadPlugin("/static/plugins/play/plugin.json",
+options,  //Object: options to pass to the plugin if any
+function(err) { //error callback });
 ```
 
 ## Developing a plugin
@@ -23,8 +25,10 @@ The *index.html* and *style.css* may be empty.
 Tributary.plugin("myPluginId", myPluginFunction);
 
 function myPluginFunction(tributary, plugin) {
-  plugin.activate = function() {};
-  plugin.deactivate = function() {};
+  plugin.activate = function() {}; //initialize, add things to the page
+  plugin.deactivate = function() {}; //remove things from the tributary object or page as needed
+  //you have access to plugin.options which includes
+  //plugins.options.elId (a unique id for a div created for the plugin)
   return plugin;
 }
 ```
