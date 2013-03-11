@@ -18,7 +18,8 @@ tb.loadPlugin(
 # Official plugins
 * [Play](https://github.com/enjalot/tributary/wiki/Plugins:-Play)  
   This provides a run loop, including some special features for playing with time.  
-
+* [Simple](https://github.com/enjalot/tributary/wiki/Plugins:-Simple)
+  This is a demonstration plugin which is easy to start with. It only adds some text to the screen and changes on variable on the tributary object
 
 # Developing a plugin
 Plugins are currently expected to provide the following files:  
@@ -52,3 +53,9 @@ Your __plugin.json__ is a manifest like:
 , "css": "style.css"
 }
 ```
+
+The plugin architecture code can be found:  
+[here](https://github.com/enjalot/tributary/blob/master/src/plugin.js)
+
+Default plugins are loaded by tributary:
+[here](https://github.com/enjalot/tributary/blob/master/sandbox/templates/inlet.handlebars#L198)
