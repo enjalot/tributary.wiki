@@ -3,7 +3,7 @@ Tributary's core functionality is being rewritten as plugins to make it easier t
 
 A current restriction is that plugins need to be served from a CORS enabled host.
 
-## Using a plugin
+# Using a plugin
 You can load a plugin by giving tributary a url to your __plugin.json__ file:
 ```
 var tb = Tributary();
@@ -12,12 +12,17 @@ options,  //Object: options to pass to the plugin if any
 function(err) { //error callback });
 ```
 
-## Developing a plugin
-Plugins are currently expected to provide a single:
-__plugin.json__  
-__index.js__  
-__index.html__  
-__style.css__  
+# Official plugins
+* [Play](https://github.com/enjalot/tributary/wiki/Plugins:-Play)  
+  This provides a run loop, including some special features for playing with time.  
+
+
+# Developing a plugin
+Plugins are currently expected to provide the following files:  
+* __plugin.json__  
+* __index.js__  
+* __index.html__  
+* __style.css__  
 
 The __index.html__ and __style.css__ may be empty.  
 __index.js__ must be of the form:
@@ -33,6 +38,14 @@ function myPluginFunction(tributary, plugin) {
 }
 ```
 
-## Official plugins
-* [Play](https://github.com/enjalot/tributary/wiki/Plugins:-Play)  
-  This provides a run loop, including some special features for playing with time.  
+Your __plugin.json__ is a manifest like:
+```
+{
+  "id": "play"
+, "description": "time controls, play with time!"
+, "url": "/static/plugins/play"
+, "js": "index.js"
+, "html": "index.html"
+, "css": "style.css"
+}
+```
