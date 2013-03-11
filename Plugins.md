@@ -1,0 +1,34 @@
+The tributary plugin system allows you to customize the tributary environment to enable new functionality.
+Tributary's core functionality is being rewritten as plugins to make it easier to improve.
+
+A current restriction is that plugins need to be served from a CORS enabled host.
+
+## Using a plugin
+You can load a plugin by giving tributary a url to your *plugin.json* file:
+```
+var tb = Tributary();
+tb.loadPlugin("/static/plugins/play/plugin.json");
+```
+
+## Developing a plugin
+Plugins are currently expected to provide a single:
+*plugin.json*  
+*index.js*  
+*index.html*  
+*style.css*  
+
+The *index.html* and *style.css* may be empty.  
+*index.js* must be of the form:
+```
+Tributary.plugin("myPluginId", myPluginFunction);
+
+function myPluginFunction(tributary, plugin) {
+  plugin.activate = function() {};
+  plugin.deactivate = function() {};
+  return plugin;
+}
+```
+
+## Official plugins
+* [Play](https://github.com/enjalot/tributary/wiki/Plugins:-Play)  
+  This provides a run loop, including some special features for playing with time.  
