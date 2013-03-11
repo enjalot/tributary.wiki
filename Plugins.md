@@ -54,6 +54,8 @@ Your __plugin.json__ is a manifest like:
 }
 ```
 
+The __js__, __html__, and __css__ objects are optional, so you can create a plugin that is just __js__ or just __css__ and __html__, depending on what you want your plugin to do. 
+
 The plugin architecture code can be found:  
 [here](https://github.com/enjalot/tributary/blob/master/src/plugin.js)
 
