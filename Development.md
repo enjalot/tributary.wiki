@@ -12,6 +12,8 @@ npm install
 cp example-settings.js settings.js
 node server.js
 ```
+**Note**: If your sandboxOrigin in settings.js is a subdomain (in the example-settings.js file it defaults to 'http://sandbox.localhost:8888') don't forget to map it in your hosts file. Example: on a Mac add '127.0.0.1	sandbox.localhost' to /private/etc/hosts.
+
 Open your browser to [http://localhost:8888/](http://localhost:8888/) or [http://localhost:8888/inlet](http://localhost:8888/inlet)
 
 #Github Auth
