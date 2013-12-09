@@ -3,7 +3,7 @@ different "views" on code which have different assumptions. Once you get into it
 find you want to make your own view. 
 
 #Setup
-Tributary depends on node for running it's server, make sure you have node.js and npm installed
+Tributary depends on node for running its server, make sure you have node.js and npm installed
 
 ```
 git clone https://github.com/enjalot/tributary
