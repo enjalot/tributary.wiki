@@ -27,7 +27,7 @@ The important things to note are the **g** and **t** variables.
 **t** is your time variable, it will be a number between 0 and 1, this is what happens internally in [d3 transitions](https://github.com/mbostock/d3/wiki/Transitions). **t** is set by the slider, so when you click Play and the slider moves, the run function will be called with the current value of the slider. The exception to this is if you set an [easing function](https://github.com/mbostock/d3/wiki/Transitions#wiki-d3_ease) (see [Useful built-ins](Delta#wiki-builtins)), the slider will move from 0 to 1 linearly, but the value of **t** will be affected by the easing function.
 
 ###Bret Victor "clones"
-If you are using the SVG display context, when you click the BV button, you will notice that you can see the past, present and future of your transition. This is done by creating a group element for 10 slices in time and calling the run function wich each distinct group at its time value. The number of clones and their opacity can be set with some built-ins described in the Useful built-ins section below.  
+If you are using the SVG display context, when you click the BV button, you will notice that you can see the past, present and future of your transition. This is done by creating a group element for 10 slices in time and calling the run function with each distinct group at its time value. The number of clones and their opacity can be set with some built-ins described in the Useful built-ins section below.  
 You can have an optional **i** variable in the Delta structure: 
 ```js
 tributary.init = function(g, i) {
