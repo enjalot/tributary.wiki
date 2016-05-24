@@ -9,7 +9,7 @@ The are several [Plugins](https://github.com/enjalot/tributary/wiki/Plugins) whi
 
 ##Getting Started
 You can create a new tributary at:  
-[http://tributary.io/inlet](http://enjalot.com/inlet)
+[http://tributary.io/inlet](http://tributary.io/inlet)
 
 ##What does it do?
 Tributary helps you to write code in the browser, and see the results immediately! Whenever you type anything into the code editor, Tributary will re-evaluate the code. 
